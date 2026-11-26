@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1B3022">
+  <title>Guia de Plantio — Papel-Semente | 5ª Mostra Científica</title>
+  <meta name="description" content="Aprenda a plantar seu cartão de papel-semente produzido com fibras do semiárido e pigmentos naturais. 5ª Mostra Científica — Colégio Estadual Boanovense.">
+
+  <!-- Prévia limpa ao compartilhar no WhatsApp -->
+  <meta property="og:title" content="Lixo que vira semente, papel que vira alimento">
+  <meta property="og:description" content="Guia rápido de plantio e resultados da pesquisa com papel-semente do semiárido (Colégio Estadual Boanovense).">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon minimalista em SVG inline -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B3022'/%3E%3Cpath d='M16 24V13m0 0c0-5 5-7 8-7 0 5-2 8-8 7zm0 3c0-4-4-6-7-6 0 4 2 7 7 6z' stroke='%23F6F3EC' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Tipografia editorial com fallback seguro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #F6F3EC;
+      --surface: #FFFDF9;
+      --surface-alt: #EFECE3;
+      --ink: #1C231E;
+      --ink-muted: #555E57;
+      --border: #DDD6C7;
+      --accent: #1B3022;
+      --accent-soft: #E5ECE7;
+      --curcuma: #B57B14;
+      --beterraba: #8F2D43;
+      --natural: #7B6D57;
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Faixa institucional superior */
+    .topbar {
+      background-color: var(--accent);
+      color: #E9EDE9;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 10px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Cabeçalho */
+    header {
+      padding: 40px 0 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .kicker {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.85rem, 6vw, 2.45rem);
+      font-weight: 600;
+      line-height: 1.18;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .lead {
+      color: var(--ink-muted);
+      font-size: 1rem;
+      max-width: 58ch;
+      margin-bottom: 24px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: #FFFDF9;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      padding: 12px 20px;
+      border-radius: var(--radius);
+      min-height: 46px;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    /* Seções */
+    section {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      margin-bottom: 24px;
+    }
+
+    /* Passo a passo de plantio */
+    .steps {
+      display: grid;
+      gap: 14px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: 38px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .step-num {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      width: 38px;
+      height: 38px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .callout {
+      margin-top: 18px;
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    /* Seletor interativo de papel */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 10px;
+      min-height: 48px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--accent);
+      color: #FFFDF9;
+      border-color: var(--accent);
+    }
+
+    .swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+
+    .tab-btn[aria-selected="true"] .swatch {
+      border-color: rgba(255, 255, 255, 0.6);
+    }
+
+    .paper-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+    }
+
+    .paper-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .paper-comp {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .metric-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+
+    .metric-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .metric-value {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .metric-sub {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .paper-tip {
+      font-size: 0.9rem;
+      color: var(--ink);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Resultados do experimento */
+    .chart {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .bar-row {
+      display: grid;
+      gap: 5px;
+    }
+
+    .bar-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+    }
+
+    .bar-track {
+      width: 100%;
+      height: 10px;
+      background: var(--surface-alt);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 99px;
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+    }
+
+    summary {
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    .details-body {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      display: grid;
+      gap: 10px;
+    }
+
+    .details-body strong {
+      color: var(--ink);
+    }
+
+    /* Rodapé e Autoria Digital */
+    footer {
+      padding: 36px 0 48px;
+    }
+
+    .school-credits {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin-bottom: 28px;
+    }
+
+    .school-credits strong {
+      color: var(--ink);
+    }
+
+    .dev-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .dev-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .dev-name {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .dev-edu {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    .dev-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 10px 14px;
+      min-height: 44px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      background: var(--bg);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .contact-btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 480px) {
+      .tabs {
+        grid-template-columns: 1fr;
+      }
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+      .dev-links {
+        flex-direction: column;
+      }
+      .contact-btn {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>5ª Mostra Científica 2026</span>
+      <span>Colégio Estadual Boanovense • 1º A Vespertino</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <p class="kicker">Guia de Cultivo • Artesanato Sustentável</p>
+      <h1>Lixo que vira semente, papel que vira alimento</h1>
+      <p class="lead">
+        Você recebeu um cartão feito artesanalmente com 70% de papel reciclado e 30% de fibras e mucilagem vegetal do semiárido. Siga as etapas abaixo para germinar as sementes em casa.
+      </p>
+      <a href="#como-plantar" class="btn-primary">
+        <span>Ver passo a passo de plantio</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section id="como-plantar">
+      <div class="container">
+        <h2>Como plantar seu papel-semente</h2>
+        <p class="section-desc">O processo é simples e pode ser feito em um vaso pequeno, copo reutilizado ou diretamente no canteiro.</p>
+
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <div>
+              <h3>Prepare e umedeça o papel</h3>
+              <p>Rasgue o papel em pedaços menores com cuidado para não danificar as sementes visíveis. Umedeça levemente com água antes de colocá-lo na terra.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <div>
+              <h3>Plante em camada rasa</h3>
+              <p>Acomode os pedaços sobre terra vegetal ou substrato solto e cubra com uma camada bem fina de terra (entre 0,5 cm e 1 cm), sem compactar demais.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <div>
+              <h3>Regue sem encharcar</h3>
+              <p>Mantenha o solo levemente úmido uma vez ao dia, de preferência no início da manhã. O excesso de água pode apodrecer a semente.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">04</div>
+            <div>
+              <h3>Luz suave e acompanhamento</h3>
+              <p>Deixe o vaso em local bem iluminado, protegido do sol forte direto nos primeiros dias. Os primeiros brotos costumam surgir entre o 3º e o 8º dia.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="callout">
+          <strong>Por que consome menos água?</strong> A mucilagem natural extraída do quiabo e do maxixe atua como um reservatório microscópico de umidade, protegendo a semente mesmo sob rega reduzida.
+        </div>
+      </div>
+    </section>
+
+    <section id="tipo-papel">
+      <div class="container">
+        <h2>Qual papel você recebeu?</h2>
+        <p class="section-desc">Selecione a cor do cartão entregue no estande para ver a composição e o tempo médio de germinação observado na pesquisa.</p>
+
+        <div class="tabs" role="tablist" aria-label="Cor do papel-semente">
+          <button class="tab-btn" role="tab" aria-selected="true" data-paper="natural">
+            <span class="swatch" style="background-color: #D9CEB8;"></span>
+            Natural
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-paper="curcuma">
+            <span class="swatch" style="background-color: #D49A2A;"></span>
+            Amarelo
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-paper="beterraba">
+            <span class="swatch" style="background-color: #A63A50;"></span>
+            Rosa / Vermelho
+          </button>
+        </div>
+
+        <div class="paper-panel" id="paper-panel" role="tabpanel">
+          <!-- Conteúdo preenchido via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <section id="pesquisa">
+      <div class="container">
+        <h2>Resultados da Mostra Científica</h2>
+        <p class="section-desc">Taxa de germinação obtida nos seis tratamentos testados com fibras do semiárido e pigmentos naturais.</p>
+
+        <div class="chart" aria-label="Gráfico de taxa de germinação por tratamento">
+          <div class="bar-row">
+            <div class="bar-header"><span>R1 — Quiabo (Natural)</span><strong>72%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 72%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-header"><span>R3 — Quiabo + Cúrcuma</span><strong>64%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 64%; background-color: var(--curcuma);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-header"><span>R2 — Maxixe (Natural)</span><strong>55%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 55%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-header"><span>R4 — Quiabo + Beterraba</span><strong>48%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 48%; background-color: var(--beterraba);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-header"><span>R6 — Maxixe + Beterraba</span><strong>31%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 31%; background-color: var(--beterraba);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-header"><span>R5 — Maxixe + Cúrcuma</span><strong>15%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 15%; background-color: var(--curcuma);"></div></div>
+          </div>
+        </div>
+
+        <details>
+          <summary>Sobre o projeto e equipe pesquisadora</summary>
+          <div class="details-body">
+            <p><strong>Proporção testada:</strong> 70% polpa de papel reciclado + 30% fibras e mucilagem vegetal (quiabo ou maxixe), com secagem à sombra para preservar a viabilidade das sementes.</p>
+            <p><strong>Autores (1º A Vespertino):</strong> Ana Caroline Meira, Ana Luísa Jesus, Hevilyn Xavier, Jessica Monteiro, Maria Clara Mendonça, Rafael Novaes e Ryan Almeida.</p>
+            <p><strong>Professores orientadores:</strong> João Leno Pereira e Luiz Vieira.</p>
+            <p><strong>Instituição:</strong> Colégio Estadual Boanovense — Boa Nova, Bahia (NTE-22 • Território Médio Rio de Contas).</p>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="school-credits">
+        <strong>5ª Mostra Científica 2026</strong> — Bahia em debate: fronteiras sócio-científicas, soberania e direitos.
+      </p>
+
+      <div class="dev-card">
+        <p class="dev-tag">Desenvolvimento Web</p>
+        <p class="dev-name">Osmir Santos Meira</p>
+        <p class="dev-edu">Graduando em Bacharelado em Sistemas de Informação — IFBA (Campus Vitória da Conquista)</p>
+
+        <div class="dev-links">
+          <a class="contact-btn" href="https://www.linkedin.com/in/osmir-meira-6532b4260/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+
+          <a class="contact-btn" href="https://wa.me/5577999173041?text=Ol%C3%A1%20Osmir%2C%20acessei%20o%20site%20do%20projeto%20Papel-Semente%20na%20Mostra%20Cient%C3%ADfica%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2m5.82 14.01c-.25.7-1.44 1.34-2 1.42-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09s.77-2.19 1.04-2.49c.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.52.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+            <span>WhatsApp • (77) 99917-3041</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PAPERS = {
+      natural: {
+        title: "Papel Natural (Sem pigmento)",
+        comp: "70% polpa de papel reciclado + 30% fibras e mucilagem de quiabo ou maxixe.",
+        quiabo: "3º dia (72% de germinação)",
+        maxixe: "4º dia (55% de germinação)",
+        tip: "Foi a formulação com melhor desempenho geral no experimento. Mantém boa resistência para dobraduras e escrita, com rápida absorção de água."
+      },
+      curcuma: {
+        title: "Papel Amarelo (Pigmento de Cúrcuma)",
+        comp: "70% polpa reciclada + 30% fibras vegetais + extrato aquoso natural de cúrcuma (açafrão-da-terra).",
+        quiabo: "3º dia (64% de germinação)",
+        maxixe: "8º dia (15% de germinação)",
+        tip: "A cúrcuma manteve a tonalidade estável após a secagem. No caso das sementes de maxixe, a germinação tende a levar alguns dias a mais — mantenha a umidade constante."
+      },
+      beterraba: {
+        title: "Papel Rosa / Avermelhado (Pigmento de Beterraba)",
+        comp: "70% polpa reciclada + 30% fibras vegetais + solução concentrada filtrada de beterraba.",
+        quiabo: "3º dia (48% de germinação)",
+        maxixe: "5º dia (31% de germinação)",
+        tip: "Por ser um corante 100% vegetal, a cor pode clarear levemente com o tempo ou sol. Evite encharcar o substrato para preservar o vigor inicial da muda."
+      }
+    };
+
+    const panel = document.getElementById("paper-panel");
+    const buttons = document.querySelectorAll(".tab-btn");
+
+    function renderPaper(key) {
+      const data = PAPERS[key];
+      panel.innerHTML = `
+        <h3 class="paper-title">${data.title}</h3>
+        <p class="paper-comp">${data.comp}</p>
+        <div class="metrics">
+          <div class="metric-box">
+            <div class="metric-label">Semente de Quiabo</div>
+            <div class="metric-value">${data.quiabo.split(" (")[0]}</div>
+            <div class="metric-sub">${data.quiabo.split(" (")[1].replace(")", "")}</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">Semente de Maxixe</div>
+            <div class="metric-value">${data.maxixe.split(" (")[0]}</div>
+            <div class="metric-sub">${data.maxixe.split(" (")[1].replace(")", "")}</div>
+          </div>
+        </div>
+        <p class="paper-tip"><strong>Observação de cultivo:</strong> ${data.tip}</p>
+      `;
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        buttons.forEach((b) => b.setAttribute("aria-selected", "false"));
+        btn.setAttribute("aria-selected", "true");
+        renderPaper(btn.dataset.paper);
+      });
+    });
+
+    renderPaper("natural");
+  </script>
+</body>
+</html>
